@@ -210,8 +210,3 @@ sudo rm /etc/modprobe.d/alc289.conf
 sudo rm /lib/firmware/alc289-xps15.fw
 sudo depmod -a && sudo dracut --force && systemctl reboot -i
 ```
-
-
-
-*Discovered and documented by Fabian, 2026-03-01*
-*Special thanks to the Linux ALSA community*
